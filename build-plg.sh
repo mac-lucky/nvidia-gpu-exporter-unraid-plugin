@@ -7,9 +7,9 @@ OUT="${1:-$(dirname "$0")/nvidia_gpu_exporter.plg}"
 
 # Single source of truth for versions. The auto-update workflow rewrites the
 # three lines below and re-runs this script; nothing under src/ carries a version.
-VERSION="2026.12.07"
-EXPORTER_VERSION="2.1.0"
-EXPORTER_SHA256="c06ab65bc80d7aba64b5b0cd1214cee0d9f79c9cede111f2e065043bbeeead0c"
+VERSION="2026.12.14"
+EXPORTER_VERSION="2.2.0"
+EXPORTER_SHA256="51174ff19cb52597d1aeb5605a1df176b9ef97dc71c54a13e1766e69eef3c071"
 DOWNLOAD_URL="https://github.com/utkuozdemir/nvidia_gpu_exporter/releases/download/v${EXPORTER_VERSION}/nvidia_gpu_exporter_${EXPORTER_VERSION}_linux_x86_64.tar.gz"
 
 # Guard: a literal ]]> in any embedded text file would break its CDATA section.
@@ -86,6 +86,9 @@ cat <<XMLHEAD
         min="6.9">
 
 <CHANGES>
+###2026.12.14
+- Updated to nvidia-gpu-exporter v2.2.0
+- Auto-updated via GitHub Actions
 ###2026.12.07
 - Updated to nvidia-gpu-exporter v2.1.0
 - Auto-updated via GitHub Actions
